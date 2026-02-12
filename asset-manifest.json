@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/job-listing-assignment/static/css/main.91149aab.css",
+    "main.js": "/job-listing-assignment/static/js/main.9d8838bd.js",
+    "index.html": "/job-listing-assignment/index.html",
+    "main.91149aab.css.map": "/job-listing-assignment/static/css/main.91149aab.css.map",
+    "main.9d8838bd.js.map": "/job-listing-assignment/static/js/main.9d8838bd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91149aab.css",
+    "static/js/main.9d8838bd.js"
+  ]
+}
